@@ -1,2 +1,6 @@
 jcufucvuty
+<<<<<<< HEAD
 44
+=======
+4
+>>>>>>> staging
